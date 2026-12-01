@@ -1,17 +1,7 @@
 # catalog_app
 
-A new Flutter project.
+A Flutter project activity.
 
-## Getting Started
+### Layout Choices and Breakpoints
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The Catalog App uses a responsive layout to provide a consistent and user-friendly experience across different screen sizes. On smaller screens, such as mobile phones, products are displayed in a two column grid to keep the interface organized and easy to navigate. On tablets and medium sized screens, the grid adjusts to three columns, while larger screens use four or more columns to maximize available space. The layout uses responsive breakpoints to automatically adjust the number of columns, spacing, and sizing of product cards, ensuring that images and product information remain clear and properly aligned on all devices
